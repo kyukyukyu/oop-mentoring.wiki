@@ -7,4 +7,4 @@
 
 ## 다가올 일정 (Upcoming)
 
-* 2015/05/18 16:00 ~ 18:00 한양대학교 IT/BT관 503호 (Room 503, IT/BT building in Hanyang University)
+* 2015/05/18 16:00 ~ 18:00 한양대학교 IT/BT관 ~~503~~ 504-1호 (Room ~~503~~ 504-1, IT/BT building in Hanyang University)
